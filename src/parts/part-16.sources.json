@@ -1,0 +1,28 @@
+{
+  "given": {
+    "branch": "main",
+    "path": "lessons/16-output-parser/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/16-output-parser/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/16-main.txt",
+    "outputLines": "7-9"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/16-output-parser/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/16-main.txt",
+    "outputLines": "has:▶ 16-output-parser,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/16-output-parser/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/16-solutions.txt",
+    "outputLines": "has:▶ 16-output-parser,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

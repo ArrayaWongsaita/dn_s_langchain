@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/39-load-documents/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/39-main.txt",
+    "outputLines": "has:— ตัวอย่างที่ให้มา,has:pageContent ยาว,has:metadata:,has:source:,has:},has:บรรทัดแรก"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/39-load-documents/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/39-main.txt",
+    "outputLines": "has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/39-load-documents/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/39-solutions.txt",
+    "outputLines": "has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

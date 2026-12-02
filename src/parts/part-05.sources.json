@@ -1,0 +1,33 @@
+{
+  "provider": {
+    "branch": "main",
+    "path": "lessons/05-axios-swap/lesson.ts",
+    "lang": "typescript"
+  },
+  "askChat": {
+    "branch": "main",
+    "path": "lessons/05-axios-swap/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/05-axios-swap/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/05-main.txt",
+    "outputLines": "has:Groq →"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/05-axios-swap/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/05-main.txt",
+    "outputLines": "has:▶ 05-axios-swap,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/05-axios-swap/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/05-solutions.txt",
+    "outputLines": "has:▶ 05-axios-swap,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

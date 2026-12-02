@@ -1,0 +1,28 @@
+{
+  "given": {
+    "branch": "main",
+    "path": "lessons/46-grounded-prompt/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/46-grounded-prompt/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/46-main.txt",
+    "outputLines": "has:มีบริบท → อย่างน้อย"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/46-grounded-prompt/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/46-main.txt",
+    "outputLines": "has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/46-grounded-prompt/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/46-solutions.txt",
+    "outputLines": "has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

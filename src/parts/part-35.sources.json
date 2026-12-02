@@ -1,0 +1,33 @@
+{
+  "helper": {
+    "branch": "main",
+    "path": "lessons/35-fake-model-test/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/35-fake-model-test/lesson.ts",
+    "lang": "typescript"
+  },
+  "example-run": {
+    "branch": "main",
+    "path": "lessons/35-fake-model-test/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/35-main.txt",
+    "outputLines": "has:human:,has:ai: (ไม่มีข้อความ),has:tool: 42,has:ai: ผลลัพธ์คือ"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/35-fake-model-test/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/35-main.txt",
+    "outputLines": "has:▶ 35-fake-model-test,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/35-fake-model-test/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/35-solutions.txt",
+    "outputLines": "has:▶ 35-fake-model-test,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

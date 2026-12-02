@@ -1,0 +1,28 @@
+{
+  "example-call": {
+    "branch": "main",
+    "path": "lessons/29-agent-structured-output/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/29-agent-structured-output/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/29-main.txt",
+    "outputLines": "has:structuredResponse →,has:typeof structuredResponse.result →"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/29-agent-structured-output/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/29-main.txt",
+    "outputLines": "has:▶ 29-agent-structured-output,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/29-agent-structured-output/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/29-solutions.txt",
+    "outputLines": "has:▶ 29-agent-structured-output,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

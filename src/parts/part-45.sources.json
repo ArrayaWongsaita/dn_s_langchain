@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/45-pgvector-filter/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/45-main.txt",
+    "outputLines": "has:k=3 ไม่กรอง,has:กรอง topic"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/45-pgvector-filter/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/45-main.txt",
+    "outputLines": "has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/45-pgvector-filter/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/45-solutions.txt",
+    "outputLines": "has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

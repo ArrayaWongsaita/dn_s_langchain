@@ -1,0 +1,28 @@
+{
+  "lesson": {
+    "branch": "main",
+    "path": "lessons/37-cosine-similarity/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/37-cosine-similarity/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/37-main.txt",
+    "outputLines": "has:dot(แมว,has:ตัวเลขนี้บอกความใกล้"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/37-cosine-similarity/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/37-main.txt",
+    "outputLines": "has:▶ 37-cosine-similarity,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/37-cosine-similarity/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/37-solutions.txt",
+    "outputLines": "has:▶ 37-cosine-similarity,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

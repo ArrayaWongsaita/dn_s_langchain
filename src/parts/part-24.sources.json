@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/24-tool-define/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/24-main.txt",
+    "outputLines": "has:— ตัวอย่างที่ให้มา (รันจริง) —,has:เรียก get_time →,has:ชื่อเครื่องมือ →,has:คำอธิบาย →"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/24-tool-define/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/24-main.txt",
+    "outputLines": "has:▶ 24-tool-define,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/24-tool-define/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/24-solutions.txt",
+    "outputLines": "has:▶ 24-tool-define,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

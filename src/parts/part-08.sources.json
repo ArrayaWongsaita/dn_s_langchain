@@ -1,0 +1,28 @@
+{
+  "helper": {
+    "branch": "main",
+    "path": "lessons/08-ai-message/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/08-ai-message/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/08-main.txt",
+    "outputLines": "has:— ตัวอย่างที่ให้มา,has:content →,has:total_tokens →"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/08-ai-message/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/08-main.txt",
+    "outputLines": "has:▶ 08-ai-message,has:— ตัวอย่างที่ให้มา,has:content →,has:total_tokens →,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/08-ai-message/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/08-solutions.txt",
+    "outputLines": "has:▶ 08-ai-message,has:— ตัวอย่างที่ให้มา,has:content →,has:total_tokens →,has:✅,has:สรุป"
+  }
+}

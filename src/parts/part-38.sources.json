@@ -1,0 +1,28 @@
+{
+  "lesson": {
+    "branch": "main",
+    "path": "lessons/38-semantic-rank/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/38-semantic-rank/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/38-main.txt",
+    "outputLines": "has:คำถาม: วิธีทำไข่เจียว,has:0."
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/38-semantic-rank/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/38-main.txt",
+    "outputLines": "has:▶ 38-semantic-rank,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/38-semantic-rank/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/38-solutions.txt",
+    "outputLines": "has:▶ 38-semantic-rank,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

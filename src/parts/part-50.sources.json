@@ -1,0 +1,33 @@
+{
+  "contextFor": {
+    "branch": "main",
+    "path": "lessons/50-rag-agent/lesson.ts",
+    "lang": "typescript"
+  },
+  "policyAgent": {
+    "branch": "main",
+    "path": "lessons/50-rag-agent/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/50-rag-agent/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/50-main.txt",
+    "outputLines": "has:ถาม: ลาพักร้อน,has:12 วันต่อปี,has:ถาม: สวัสดี"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/50-rag-agent/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/50-main.txt",
+    "outputLines": "has:▶ 50-rag-agent,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/50-rag-agent/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/50-solutions.txt",
+    "outputLines": "has:▶ 50-rag-agent,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

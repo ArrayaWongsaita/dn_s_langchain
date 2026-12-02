@@ -1,0 +1,33 @@
+{
+  "curl": {
+    "branch": "main",
+    "path": "lessons/21-swap-provider/lesson.ts",
+    "lang": "typescript"
+  },
+  "given": {
+    "branch": "main",
+    "path": "lessons/21-swap-provider/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/21-swap-provider/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/21-main.txt",
+    "outputLines": "6-7"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/21-swap-provider/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/21-main.txt",
+    "outputLines": "has:▶ 21-swap-provider,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/21-swap-provider/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/21-solutions.txt",
+    "outputLines": "has:▶ 21-swap-provider,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

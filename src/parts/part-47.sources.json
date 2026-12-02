@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/47-retriever/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/47-main.txt",
+    "outputLines": "has:retriever k=2,has:วันนี้อากาศร้อน,has:บอลไทย"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/47-retriever/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/47-main.txt",
+    "outputLines": "has:▶ 47-retriever,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/47-retriever/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/47-solutions.txt",
+    "outputLines": "has:▶ 47-retriever,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

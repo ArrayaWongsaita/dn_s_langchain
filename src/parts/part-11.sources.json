@@ -1,0 +1,30 @@
+{
+  "steady": {
+    "branch": "main",
+    "path": "lessons/11-temperature/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/11-solutions.txt",
+    "outputLines": "has:temperature 0"
+  },
+  "varied": {
+    "branch": "main",
+    "path": "lessons/11-temperature/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/11-solutions.txt",
+    "outputLines": "has:temperature 1"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/11-temperature/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/11-main.txt",
+    "outputLines": "has:▶ 11-temperature,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/11-temperature/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/11-solutions.txt",
+    "outputLines": "has:▶ 11-temperature,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

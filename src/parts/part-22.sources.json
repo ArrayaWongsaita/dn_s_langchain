@@ -1,0 +1,35 @@
+{
+  "broken-card": {
+    "branch": "main",
+    "path": "lessons/22-fallback/lesson.ts",
+    "lang": "typescript"
+  },
+  "fail-half": {
+    "branch": "main",
+    "path": "lessons/22-fallback/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/22-main.txt",
+    "outputLines": "7"
+  },
+  "wrapped-half": {
+    "branch": "main",
+    "path": "lessons/22-fallback/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/22-main.txt",
+    "outputLines": "8"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/22-fallback/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/22-main.txt",
+    "outputLines": "has:▶ 22-fallback,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/22-fallback/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/22-solutions.txt",
+    "outputLines": "has:▶ 22-fallback,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

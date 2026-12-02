@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/43-pgvector-add/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/43-main.txt",
+    "outputLines": "has:แถวในตาราง,has:แถวแรก"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/43-pgvector-add/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/43-main.txt",
+    "outputLines": "has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/43-pgvector-add/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/43-solutions.txt",
+    "outputLines": "has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

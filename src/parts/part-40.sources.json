@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/40-split-text/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/40-main.txt",
+    "outputLines": "has:ตัวอักษร → ,has:ชิ้นที่"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/40-split-text/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/40-main.txt",
+    "outputLines": "has:▶ 40-split-text,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/40-split-text/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/40-solutions.txt",
+    "outputLines": "has:▶ 40-split-text,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

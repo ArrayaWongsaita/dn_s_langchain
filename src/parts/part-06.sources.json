@@ -1,0 +1,28 @@
+{
+  "provider": {
+    "branch": "main",
+    "path": "lessons/06-axios-fallback/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/06-axios-fallback/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/06-main.txt",
+    "outputLines": "has:tokenme ตอบ →"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/06-axios-fallback/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/06-main.txt",
+    "outputLines": "has:▶ 06-axios-fallback,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/06-axios-fallback/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/06-solutions.txt",
+    "outputLines": "has:▶ 06-axios-fallback,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

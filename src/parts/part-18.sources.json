@@ -1,0 +1,30 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/18-zod-schema/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/18-main.txt",
+    "outputLines": "7"
+  },
+  "example-bad": {
+    "branch": "main",
+    "path": "lessons/18-zod-schema/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/18-main.txt",
+    "outputLines": "8-9"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/18-zod-schema/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/18-main.txt",
+    "outputLines": "has:▶ 18-zod-schema,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/18-zod-schema/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/18-solutions.txt",
+    "outputLines": "has:▶ 18-zod-schema,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

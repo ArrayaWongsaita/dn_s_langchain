@@ -1,0 +1,40 @@
+{
+  "loop-question": {
+    "branch": "main",
+    "path": "lessons/26-tool-result/lesson.ts",
+    "lang": "typescript"
+  },
+  "loop-run": {
+    "branch": "main",
+    "path": "lessons/26-tool-result/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/26-main.txt",
+    "outputLines": "has:ผลของเครื่องมือ →"
+  },
+  "loop-wrap": {
+    "branch": "main",
+    "path": "lessons/26-tool-result/lesson.ts",
+    "lang": "typescript"
+  },
+  "loop-final": {
+    "branch": "main",
+    "path": "lessons/26-tool-result/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/26-main.txt",
+    "outputLines": "has:คำตอบสุดท้าย →"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/26-tool-result/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/26-main.txt",
+    "outputLines": "has:▶ 26-tool-result,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/26-tool-result/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/26-solutions.txt",
+    "outputLines": "has:▶ 26-tool-result,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

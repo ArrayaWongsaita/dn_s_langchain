@@ -1,0 +1,28 @@
+{
+  "callGroq": {
+    "branch": "main",
+    "path": "lessons/04-axios-error/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/04-axios-error/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/04-solutions.txt",
+    "outputLines": "has:key ผิด (ตั้งใจ),has:key ถูก"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/04-axios-error/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/04-main.txt",
+    "outputLines": "has:▶ 04-axios-error,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/04-axios-error/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/04-solutions.txt",
+    "outputLines": "has:▶ 04-axios-error,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

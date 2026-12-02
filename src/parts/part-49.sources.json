@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/49-rag-sources/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/49-main.txt",
+    "outputLines": "has:คำตอบ:,has:แหล่งที่มา:"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/49-rag-sources/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/49-main.txt",
+    "outputLines": "has:▶ 49-rag-sources,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/49-rag-sources/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/49-solutions.txt",
+    "outputLines": "has:▶ 49-rag-sources,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

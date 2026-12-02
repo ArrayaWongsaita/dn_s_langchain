@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/23-init-chat-model/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/23-main.txt",
+    "outputLines": "has:— ตัวอย่างที่ให้มา (รันจริง) —,has:คำตอบ →"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/23-init-chat-model/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/23-main.txt",
+    "outputLines": "has:▶ 23-init-chat-model,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/23-init-chat-model/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/23-solutions.txt",
+    "outputLines": "has:▶ 23-init-chat-model,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/25-tool-calls/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/25-main.txt",
+    "outputLines": "has:— ตัวอย่างที่ให้มา (รันจริง) —,has:tool_calls →,has:content →"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/25-tool-calls/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/25-main.txt",
+    "outputLines": "has:▶ 25-tool-calls,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/25-tool-calls/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/25-solutions.txt",
+    "outputLines": "has:▶ 25-tool-calls,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

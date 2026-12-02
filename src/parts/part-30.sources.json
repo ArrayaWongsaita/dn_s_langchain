@@ -1,0 +1,42 @@
+{
+  "example-lines": {
+    "branch": "main",
+    "path": "lessons/30-agent-memory/lesson.ts",
+    "lang": "typescript"
+  },
+  "example-t1": {
+    "branch": "main",
+    "path": "lessons/30-agent-memory/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/30-solutions.txt",
+    "outputLines": "has:t1 รอบแรก →"
+  },
+  "example-t1-again": {
+    "branch": "main",
+    "path": "lessons/30-agent-memory/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/30-solutions.txt",
+    "outputLines": "has:t1 ถามอีกครั้ง →"
+  },
+  "example-t2": {
+    "branch": "main",
+    "path": "lessons/30-agent-memory/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/30-solutions.txt",
+    "outputLines": "has:t2 thread ใหม่ →"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/30-agent-memory/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/30-main.txt",
+    "outputLines": "has:▶ 30-agent-memory,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/30-agent-memory/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/30-solutions.txt",
+    "outputLines": "has:▶ 30-agent-memory,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

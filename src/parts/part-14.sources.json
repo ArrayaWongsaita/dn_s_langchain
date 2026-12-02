@@ -1,0 +1,28 @@
+{
+  "given": {
+    "branch": "main",
+    "path": "lessons/14-prompt-template/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/14-prompt-template/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/14-main.txt",
+    "outputLines": "has:SystemMessage →,has:HumanMessage →,has:คำตอบ →"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/14-prompt-template/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/14-main.txt",
+    "outputLines": "has:▶ 14-prompt-template,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/14-prompt-template/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/14-solutions.txt",
+    "outputLines": "has:▶ 14-prompt-template,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

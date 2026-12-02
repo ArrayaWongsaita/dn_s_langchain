@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/42-pgvector-setup/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/42-main.txt",
+    "outputLines": "7-11"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/42-pgvector-setup/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/42-main.txt",
+    "outputLines": "has:▶ 42-pgvector-setup,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/42-pgvector-setup/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/42-solutions.txt",
+    "outputLines": "has:▶ 42-pgvector-setup,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

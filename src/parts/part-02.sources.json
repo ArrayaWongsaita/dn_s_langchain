@@ -1,0 +1,28 @@
+{
+  "askGroqRaw": {
+    "branch": "main",
+    "path": "lessons/02-axios-read-reply/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/02-axios-read-reply/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/02-main.txt",
+    "outputLines": "has:— ตัวอย่างที่ให้มา,has:data.model,has:data.choices[0].finish_reason"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/02-axios-read-reply/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/02-main.txt",
+    "outputLines": "has:▶ 02-axios-read-reply,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/02-axios-read-reply/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/02-solutions.txt",
+    "outputLines": "has:▶ 02-axios-read-reply,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

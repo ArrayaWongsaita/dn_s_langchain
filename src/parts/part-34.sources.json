@@ -1,0 +1,37 @@
+{
+  "middleware-line": {
+    "branch": "main",
+    "path": "lessons/34-human-in-the-loop/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/34-main.txt",
+    "outputLines": "has:หยุดรออนุมัติ"
+  },
+  "example-stop": {
+    "branch": "main",
+    "path": "lessons/34-human-in-the-loop/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/34-main.txt",
+    "outputLines": "has:หยุดรออนุมัติ"
+  },
+  "example-resume": {
+    "branch": "main",
+    "path": "lessons/34-human-in-the-loop/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/34-main.txt",
+    "outputLines": "has:หลังอนุมัติ"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/34-human-in-the-loop/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/34-main.txt",
+    "outputLines": "has:▶ 34-human-in-the-loop,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/34-human-in-the-loop/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/34-solutions.txt",
+    "outputLines": "has:▶ 34-human-in-the-loop,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

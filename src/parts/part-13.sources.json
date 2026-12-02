@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/13-max-tokens/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/13-main.txt",
+    "outputLines": "has:— ตัวอย่างที่ให้มา,has:content →,has:finish_reason →"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/13-max-tokens/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/13-main.txt",
+    "outputLines": "has:▶ 13-max-tokens,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/13-max-tokens/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/13-solutions.txt",
+    "outputLines": "has:▶ 13-max-tokens,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

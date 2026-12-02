@@ -1,0 +1,28 @@
+{
+  "run-question": {
+    "branch": "main",
+    "path": "lessons/28-agent-trace/lesson.ts",
+    "lang": "typescript"
+  },
+  "trace": {
+    "branch": "main",
+    "path": "lessons/28-agent-trace/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/28-main.txt",
+    "outputLines": "has:human: 12 บวก 30,has:ai: (ไม่มีข้อความ),has:tool: 42,has:ai: 12 บวก 30"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/28-agent-trace/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/28-main.txt",
+    "outputLines": "has:▶ 28-agent-trace,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/28-agent-trace/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/28-solutions.txt",
+    "outputLines": "has:▶ 28-agent-trace,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

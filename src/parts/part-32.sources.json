@@ -1,0 +1,23 @@
+{
+  "code": {
+    "branch": "main",
+    "path": "lessons/32-first-middleware/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/32-solutions.txt",
+    "outputLines": "has:— ตัวอย่างที่ให้มา,has:→ เรียกโมเดล,has:คำตอบสุดท้าย"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/32-first-middleware/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/32-main.txt",
+    "outputLines": "has:▶ 32-first-middleware,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/32-first-middleware/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/32-solutions.txt",
+    "outputLines": "has:▶ 32-first-middleware,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

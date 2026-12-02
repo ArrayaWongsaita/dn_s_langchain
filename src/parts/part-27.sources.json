@@ -1,0 +1,28 @@
+{
+  "example-run": {
+    "branch": "main",
+    "path": "lessons/27-agent/lesson.ts",
+    "lang": "typescript"
+  },
+  "example-answer": {
+    "branch": "main",
+    "path": "lessons/27-agent/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/27-main.txt",
+    "outputLines": "has:คำตอบสุดท้าย"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/27-agent/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/27-main.txt",
+    "outputLines": "has:▶ 27-agent,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/27-agent/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/27-solutions.txt",
+    "outputLines": "has:▶ 27-agent,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

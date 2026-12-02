@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/36-embed-text/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/36-main.txt",
+    "outputLines": "has:ความยาวเวกเตอร์,has:ตัวเลข 5 ตัวแรก"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/36-embed-text/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/36-main.txt",
+    "outputLines": "has:▶ 36-embed-text,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/36-embed-text/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/36-solutions.txt",
+    "outputLines": "has:▶ 36-embed-text,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

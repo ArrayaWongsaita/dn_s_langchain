@@ -1,0 +1,35 @@
+{
+  "askGroq": {
+    "branch": "main",
+    "path": "lessons/03-axios-roles/lesson.ts",
+    "lang": "typescript"
+  },
+  "plain": {
+    "branch": "main",
+    "path": "lessons/03-axios-roles/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/03-solutions.txt",
+    "outputLines": "has:ไม่มี system →"
+  },
+  "pirate": {
+    "branch": "main",
+    "path": "lessons/03-axios-roles/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/03-solutions.txt",
+    "outputLines": "has:มี system → ฟ้ามัน"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/03-axios-roles/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/03-main.txt",
+    "outputLines": "has:▶ 03-axios-roles,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/03-axios-roles/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/03-solutions.txt",
+    "outputLines": "has:▶ 03-axios-roles,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model": {
+    "branch": "main",
+    "path": "lessons/10-history/lesson.ts",
+    "lang": "typescript"
+  },
+  "example": {
+    "branch": "main",
+    "path": "lessons/10-history/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/10-main.txt",
+    "outputLines": "has:รอบแรก →,has:ถามใหม่ (ไม่ส่งประวัติ)"
+  },
+  "example-history": {
+    "branch": "main",
+    "path": "lessons/10-history/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/10-main.txt",
+    "outputLines": "has:ถามใหม่ (ส่งประวัติ)"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/10-history/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/10-main.txt",
+    "outputLines": "has:▶ 10-history,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/10-history/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/10-solutions.txt",
+    "outputLines": "has:▶ 10-history,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

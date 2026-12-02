@@ -1,0 +1,23 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/19-structured-output/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/19-main.txt",
+    "outputLines": "7-12"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/19-structured-output/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/19-main.txt",
+    "outputLines": "has:▶ 19-structured-output,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/19-structured-output/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/19-solutions.txt",
+    "outputLines": "has:▶ 19-structured-output,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}

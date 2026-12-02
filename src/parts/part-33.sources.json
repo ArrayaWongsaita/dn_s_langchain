@@ -1,0 +1,30 @@
+{
+  "example": {
+    "branch": "main",
+    "path": "lessons/33-summarization/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/33-main.txt",
+    "outputLines": "has:ส่งไป 8 ข้อความ"
+  },
+  "summary-text": {
+    "branch": "main",
+    "path": "lessons/33-summarization/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/33-main.txt",
+    "outputLines": "8-12"
+  },
+  "run-main": {
+    "branch": "main",
+    "path": "lessons/33-summarization/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/33-main.txt",
+    "outputLines": "has:▶ 33-summarization,has:— ตรวจแบบฝึกหัด,has:📝,has:สรุป"
+  },
+  "run-solutions": {
+    "branch": "solutions",
+    "path": "lessons/33-summarization/lesson.ts",
+    "lang": "typescript",
+    "output": "runs/33-solutions.txt",
+    "outputLines": "has:▶ 33-summarization,has:— ตรวจแบบฝึกหัด,has:✅,has:สรุป"
+  }
+}
